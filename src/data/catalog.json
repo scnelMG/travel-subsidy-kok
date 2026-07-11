@@ -1,0 +1,579 @@
+{
+  "generatedAt": "2026-07-08",
+  "sourceLinks": [
+    {
+      "id": "tour50",
+      "label": "대한민국 반값여행",
+      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+      "lastCheckedAt": "2026-07-08"
+    },
+    {
+      "id": "ktostay",
+      "label": "2026 대한민국 숙박세일 페스타",
+      "url": "https://ktostay.visitkorea.or.kr/",
+      "lastCheckedAt": "2026-07-08"
+    },
+    {
+      "id": "dgtourcard",
+      "label": "디지털 관광주민증",
+      "url": "https://korean.visitkorea.or.kr/dgtourcard/",
+      "lastCheckedAt": "2026-07-08"
+    },
+    {
+      "id": "badaro",
+      "label": "바다로",
+      "url": "https://island.haewoon.co.kr/",
+      "lastCheckedAt": "2026-07-08"
+    },
+    {
+      "id": "worker-vacation",
+      "label": "근로자 휴가지원사업",
+      "url": "https://vacation.visitkorea.or.kr/",
+      "lastCheckedAt": "2026-07-08"
+    },
+    {
+      "id": "mnuri",
+      "label": "문화누리카드",
+      "url": "https://www.mnuri.kr/main/main.do",
+      "lastCheckedAt": "2026-07-08"
+    },
+    {
+      "id": "tourapi",
+      "label": "한국관광공사 국문 관광정보 서비스",
+      "url": "https://www.data.go.kr/data/15101578/openapi.do",
+      "lastCheckedAt": "2026-07-08"
+    }
+  ],
+  "tasteTags": [
+    {
+      "id": "quiet-healing",
+      "label": "조용한 힐링",
+      "scoringHint": "혼자 이동하기 편한 자연 산책과 붐비지 않는 동선에 가산"
+    },
+    {
+      "id": "photo-vibe",
+      "label": "사진 감성",
+      "scoringHint": "전망, 바다, 골목, 정원처럼 공유 카드 소재가 되는 장소에 가산"
+    },
+    {
+      "id": "local-food",
+      "label": "지역 맛집",
+      "scoringHint": "지역 상품권이나 관광주민증 사용 맥락이 있는 식음료 동선에 가산"
+    },
+    {
+      "id": "walkable",
+      "label": "뚜벅이",
+      "scoringHint": "대중교통 또는 도보 연결이 쉬운 코스에 가산"
+    },
+    {
+      "id": "family-easy",
+      "label": "가족 편한 동선",
+      "scoringHint": "주차, 실내 대안, 짧은 이동 거리가 있는 코스에 가산"
+    },
+    {
+      "id": "summer-water",
+      "label": "여름 물놀이",
+      "scoringHint": "해변, 섬, 계곡, 해양 교통 코스에 가산"
+    }
+  ],
+  "subsidies": [
+    {
+      "id": "half-price-gangjin",
+      "name": "강진 지역사랑 휴가지원",
+      "type": "travel_rebate",
+      "benefitAmountText": "지역별 기준에 따라 여행비 일부를 지역사랑상품권 등으로 환급",
+      "paymentMethod": "local_voucher",
+      "eligibilityRules": [
+        "거주지와 인접 지역은 신청 제한 가능",
+        "방문 지역 신청 페이지에서 사전 여행 신청 필요",
+        "지역별 예산과 일정에 따라 선착순 또는 조기 마감 가능"
+      ],
+      "applicationTiming": "2026년 6월 10일 9시부터 접수 중으로 공지됨",
+      "proofRequired": true,
+      "officialUrl": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "신청접수중",
+      "sourceOwner": "한국관광공사 대한민국 구석구석",
+      "staleBehavior": "downgrade_after_7_days",
+      "applicationMode": "official_link",
+      "partnershipConfirmed": false
+    },
+    {
+      "id": "half-price-haenam",
+      "name": "해남 지역사랑 휴가지원",
+      "type": "travel_rebate",
+      "benefitAmountText": "지역별 기준에 따라 여행비 일부를 지역사랑상품권 등으로 환급",
+      "paymentMethod": "local_voucher",
+      "eligibilityRules": [
+        "거주지와 인접 지역은 신청 제한 가능",
+        "방문 지역 신청 페이지에서 사전 여행 신청 필요",
+        "지역별 예산과 일정에 따라 선착순 또는 조기 마감 가능"
+      ],
+      "applicationTiming": "3차 여행기간 2026년 6월 30일~8월 18일, 신청접수 6월 29일 9시부터로 공지됨",
+      "proofRequired": true,
+      "officialUrl": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "신청접수중",
+      "sourceOwner": "한국관광공사 대한민국 구석구석",
+      "staleBehavior": "downgrade_after_7_days",
+      "applicationMode": "official_link",
+      "partnershipConfirmed": false
+    },
+    {
+      "id": "half-price-wando",
+      "name": "완도 지역사랑 휴가지원",
+      "type": "travel_rebate",
+      "benefitAmountText": "지역별 기준에 따라 여행비 일부를 지역사랑상품권 등으로 환급",
+      "paymentMethod": "local_voucher",
+      "eligibilityRules": [
+        "거주지와 인접 지역은 신청 제한 가능",
+        "방문 지역 신청 페이지에서 사전 여행 신청 필요",
+        "2026년 7월 10일 18시 신청마감으로 공지되어 재확인 필요"
+      ],
+      "applicationTiming": "3차 여행일정 2026년 7월 1일~7월 31일, 신청마감 7월 10일 18시",
+      "proofRequired": true,
+      "officialUrl": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "조건 확인 필요",
+      "sourceOwner": "한국관광공사 대한민국 구석구석",
+      "staleBehavior": "downgrade_after_7_days",
+      "applicationMode": "official_link",
+      "partnershipConfirmed": false
+    },
+    {
+      "id": "stay-festa-2026",
+      "name": "2026 대한민국 숙박세일 페스타",
+      "type": "lodging_coupon",
+      "benefitAmountText": "비수도권 인구감소지역 숙박 할인권, 매일 오전 10시부터 선착순 발급",
+      "paymentMethod": "coupon",
+      "eligibilityRules": [
+        "발급기간과 입실기간은 2026년 6월 11일~7월 31일",
+        "비수도권 인구감소지역 85개 지자체 숙박에 한정",
+        "기한 내 할인권 소진 시 발급 불가"
+      ],
+      "applicationTiming": "매일 오전 10시부터 참여 온라인 여행사에서 선착순 발급",
+      "proofRequired": false,
+      "officialUrl": "https://ktostay.visitkorea.or.kr/",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "신청접수중",
+      "sourceOwner": "문화체육관광부·한국관광공사",
+      "staleBehavior": "downgrade_after_7_days",
+      "applicationMode": "official_link",
+      "partnershipConfirmed": false
+    },
+    {
+      "id": "digital-tourcard",
+      "name": "디지털 관광주민증",
+      "type": "resident_pass",
+      "benefitAmountText": "식음료, 관람, 체험, 쇼핑, 숙박 등 지역별 할인 혜택",
+      "paymentMethod": "onsite_discount",
+      "eligibilityRules": [
+        "디지털 관광주민증 발급 및 지역별 혜택 확인 필요",
+        "가맹점과 혜택 내용은 지역별로 다름",
+        "개인정보 및 위치기반 서비스 동의가 필요한 기능이 있을 수 있음"
+      ],
+      "applicationTiming": "대한민국 구석구석 디지털 관광주민증에서 발급 후 이용",
+      "proofRequired": false,
+      "officialUrl": "https://korean.visitkorea.or.kr/dgtourcard/",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "신청접수중",
+      "sourceOwner": "한국관광공사 대한민국 구석구석",
+      "staleBehavior": "downgrade_after_7_days",
+      "applicationMode": "toss_prepare",
+      "partnershipConfirmed": false
+    },
+    {
+      "id": "badaro-pass",
+      "name": "바다로 여객선 할인",
+      "type": "transport_discount",
+      "benefitAmountText": "연령, 이용권, 항로별 여객선 할인 가능성",
+      "paymentMethod": "onsite_discount",
+      "eligibilityRules": [
+        "2026년 세부 조건은 공식 최신 공지 재확인 필요",
+        "대상 연령, 항로, 선사별 할인율이 달라질 수 있음",
+        "구매 및 이용 조건은 바다로 공식 페이지 기준"
+      ],
+      "applicationTiming": "공식 페이지에서 이용권 및 항로 조건 확인 후 구매",
+      "proofRequired": true,
+      "officialUrl": "https://island.haewoon.co.kr/",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "조건 확인 필요",
+      "sourceOwner": "한국해운조합 바다로",
+      "staleBehavior": "info_only_allowed",
+      "applicationMode": "info_only",
+      "partnershipConfirmed": false
+    },
+    {
+      "id": "worker-vacation-point",
+      "name": "근로자 휴가지원사업",
+      "type": "travel_point",
+      "benefitAmountText": "근로자·기업·정부 분담으로 1인 국내여행경비 40만원 상당 포인트",
+      "paymentMethod": "point",
+      "eligibilityRules": [
+        "참여기업 근로자 대상",
+        "기업 참여 신청과 분담금 납부 절차 필요",
+        "개인이 즉시 단독 신청하는 혜택으로 과장하지 않음"
+      ],
+      "applicationTiming": "참여기업 신청 및 선정 이후 휴가샵 포인트 이용",
+      "proofRequired": true,
+      "officialUrl": "https://vacation.visitkorea.or.kr/",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "조건 확인 필요",
+      "sourceOwner": "한국관광공사 근로자 휴가지원사업",
+      "staleBehavior": "info_only_allowed",
+      "applicationMode": "info_only",
+      "partnershipConfirmed": false
+    },
+    {
+      "id": "mnuri-card",
+      "name": "문화누리카드",
+      "type": "welfare_card",
+      "benefitAmountText": "대상자에게 문화·관광·체육 사용처 결제 지원",
+      "paymentMethod": "point",
+      "eligibilityRules": [
+        "지원대상 여부 확인 필요",
+        "카드 발급, 재충전, 사용기간은 공식 발급 안내 기준",
+        "복지성 대상 제한이 크므로 해당자 보조 혜택으로 노출"
+      ],
+      "applicationTiming": "문화누리 공식 카드발급/잔액확인 메뉴에서 확인",
+      "proofRequired": true,
+      "officialUrl": "https://www.mnuri.kr/main/main.do",
+      "lastCheckedAt": "2026-07-08",
+      "statusLabel": "조건 확인 필요",
+      "sourceOwner": "문화누리",
+      "staleBehavior": "info_only_allowed",
+      "applicationMode": "info_only",
+      "partnershipConfirmed": false
+    }
+  ],
+  "regions": [
+    {
+      "id": "gangjin",
+      "name": "강진",
+      "province": "전라남도",
+      "subsidyIds": ["half-price-gangjin", "digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "dgtourcard", "tourapi"]
+    },
+    {
+      "id": "haenam",
+      "name": "해남",
+      "province": "전라남도",
+      "subsidyIds": ["half-price-haenam", "digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "dgtourcard", "tourapi"]
+    },
+    {
+      "id": "wando",
+      "name": "완도",
+      "province": "전라남도",
+      "subsidyIds": ["half-price-wando", "digital-tourcard", "badaro-pass", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "dgtourcard", "badaro", "tourapi"]
+    },
+    {
+      "id": "yeonggwang",
+      "name": "영광",
+      "province": "전라남도",
+      "subsidyIds": ["digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "dgtourcard", "tourapi"]
+    },
+    {
+      "id": "hadong",
+      "name": "하동",
+      "province": "경상남도",
+      "subsidyIds": ["digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "dgtourcard", "tourapi"]
+    },
+    {
+      "id": "gochang",
+      "name": "고창",
+      "province": "전북특별자치도",
+      "subsidyIds": ["digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "dgtourcard", "tourapi"]
+    }
+  ],
+  "places": [
+    {
+      "id": "gangjin-goryeo-celadon",
+      "name": "강진 고려청자박물관 권역",
+      "regionId": "gangjin",
+      "category": "culture",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "gangjin-gangjinman",
+      "name": "강진만 생태공원",
+      "regionId": "gangjin",
+      "category": "nature",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "gangjin-local-table",
+      "name": "강진 로컬 한상 거리",
+      "regionId": "gangjin",
+      "category": "food",
+      "source": "manual_curation",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "haenam-duryunsan",
+      "name": "두륜산 대흥사 권역",
+      "regionId": "haenam",
+      "category": "nature",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "haenam-ttangkkeut",
+      "name": "해남 땅끝 전망권",
+      "regionId": "haenam",
+      "category": "nature",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "haenam-market",
+      "name": "해남 읍내 로컬 식당",
+      "regionId": "haenam",
+      "category": "food",
+      "source": "manual_curation",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "wando-tower",
+      "name": "완도타워",
+      "regionId": "wando",
+      "category": "culture",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "wando-cheongsando",
+      "name": "청산도 슬로길",
+      "regionId": "wando",
+      "category": "nature",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi", "badaro"]
+    },
+    {
+      "id": "wando-port",
+      "name": "완도항 여객선 동선",
+      "regionId": "wando",
+      "category": "transport",
+      "source": "official",
+      "sourceLinks": ["badaro"]
+    },
+    {
+      "id": "yeonggwang-baeksu",
+      "name": "백수해안도로",
+      "regionId": "yeonggwang",
+      "category": "nature",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "hadong-tea",
+      "name": "하동 차밭 산책권",
+      "regionId": "hadong",
+      "category": "nature",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    },
+    {
+      "id": "gochang-dolmen",
+      "name": "고창 고인돌 유적권",
+      "regionId": "gochang",
+      "category": "culture",
+      "source": "tourapi_seed",
+      "sourceLinks": ["tourapi"]
+    }
+  ],
+  "courses": [
+    {
+      "id": "gangjin-solo-healing-day",
+      "title": "강진만 혼자 쉬는 하루",
+      "regionId": "gangjin",
+      "duration": "one_day",
+      "companionType": ["solo"],
+      "mobility": ["public_transport", "walkable"],
+      "seasonTags": ["summer", "wetland", "slow-trip"],
+      "tasteTagIds": ["quiet-healing", "walkable", "local-food"],
+      "placeIds": ["gangjin-gangjinman", "gangjin-local-table"],
+      "subsidyIds": ["half-price-gangjin", "digital-tourcard"],
+      "sourceLinks": ["tour50", "dgtourcard", "tourapi"],
+      "shareHook": "이번 주말 신청 가능한 강진 힐링 코스"
+    },
+    {
+      "id": "gangjin-culture-photo",
+      "title": "청자와 생태공원 사진 코스",
+      "regionId": "gangjin",
+      "duration": "one_day",
+      "companionType": ["friends", "couple"],
+      "mobility": ["car_recommended", "public_transport"],
+      "seasonTags": ["summer", "museum", "photo"],
+      "tasteTagIds": ["photo-vibe", "local-food"],
+      "placeIds": ["gangjin-goryeo-celadon", "gangjin-gangjinman", "gangjin-local-table"],
+      "subsidyIds": ["half-price-gangjin", "digital-tourcard"],
+      "sourceLinks": ["tour50", "tourapi"],
+      "shareHook": "지원금 체크하고 강진 감성 사진 동선"
+    },
+    {
+      "id": "haenam-solo-temple",
+      "title": "해남 대흥사 숲길 혼여행",
+      "regionId": "haenam",
+      "duration": "one_day",
+      "companionType": ["solo", "couple"],
+      "mobility": ["public_transport", "car_recommended"],
+      "seasonTags": ["summer", "forest", "temple"],
+      "tasteTagIds": ["quiet-healing", "photo-vibe"],
+      "placeIds": ["haenam-duryunsan", "haenam-market"],
+      "subsidyIds": ["half-price-haenam", "digital-tourcard"],
+      "sourceLinks": ["tour50", "tourapi"],
+      "shareHook": "해남 지원금 가능성 확인하고 숲길로"
+    },
+    {
+      "id": "haenam-end-land",
+      "title": "땅끝 전망 1박 2일",
+      "regionId": "haenam",
+      "duration": "one_night_two_days",
+      "companionType": ["friends", "family", "couple"],
+      "mobility": ["car_recommended"],
+      "seasonTags": ["summer", "view", "stay"],
+      "tasteTagIds": ["photo-vibe", "family-easy"],
+      "placeIds": ["haenam-ttangkkeut", "haenam-market"],
+      "subsidyIds": ["half-price-haenam", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "ktostay", "tourapi"],
+      "shareHook": "숙박쿠폰 가능한 1박 2일 후보"
+    },
+    {
+      "id": "wando-port-island",
+      "title": "완도항에서 청산도 슬로길",
+      "regionId": "wando",
+      "duration": "one_night_two_days",
+      "companionType": ["solo", "friends"],
+      "mobility": ["public_transport"],
+      "seasonTags": ["summer", "island", "sea"],
+      "tasteTagIds": ["summer-water", "quiet-healing", "photo-vibe"],
+      "placeIds": ["wando-port", "wando-cheongsando"],
+      "subsidyIds": ["half-price-wando", "badaro-pass", "stay-festa-2026"],
+      "sourceLinks": ["tour50", "badaro", "tourapi"],
+      "shareHook": "섬으로 가는 여름 지원금 코스"
+    },
+    {
+      "id": "wando-easy-view",
+      "title": "완도타워 가벼운 전망 코스",
+      "regionId": "wando",
+      "duration": "half_day",
+      "companionType": ["family", "couple"],
+      "mobility": ["car_recommended", "public_transport"],
+      "seasonTags": ["summer", "view", "easy"],
+      "tasteTagIds": ["family-easy", "photo-vibe"],
+      "placeIds": ["wando-tower", "wando-port"],
+      "subsidyIds": ["half-price-wando", "digital-tourcard"],
+      "sourceLinks": ["tour50", "dgtourcard", "tourapi"],
+      "shareHook": "조건 확인하고 가볍게 보는 완도 전망"
+    },
+    {
+      "id": "yeonggwang-coast-drive",
+      "title": "영광 백수해안 여름 드라이브",
+      "regionId": "yeonggwang",
+      "duration": "one_day",
+      "companionType": ["couple", "friends", "family"],
+      "mobility": ["car_recommended"],
+      "seasonTags": ["summer", "coast", "drive"],
+      "tasteTagIds": ["photo-vibe", "summer-water"],
+      "placeIds": ["yeonggwang-baeksu"],
+      "subsidyIds": ["digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["dgtourcard", "ktostay", "tourapi"],
+      "shareHook": "해안도로와 숙박 할인 후보를 함께 체크"
+    },
+    {
+      "id": "yeonggwang-friends-photo",
+      "title": "영광 친구 사진 하루",
+      "regionId": "yeonggwang",
+      "duration": "one_day",
+      "companionType": ["friends"],
+      "mobility": ["car_recommended"],
+      "seasonTags": ["summer", "photo"],
+      "tasteTagIds": ["photo-vibe", "local-food"],
+      "placeIds": ["yeonggwang-baeksu"],
+      "subsidyIds": ["digital-tourcard"],
+      "sourceLinks": ["dgtourcard", "tourapi"],
+      "shareHook": "친구에게 보내기 좋은 바다 사진 코스"
+    },
+    {
+      "id": "hadong-tea-solo",
+      "title": "하동 차밭 혼자 걷기",
+      "regionId": "hadong",
+      "duration": "one_day",
+      "companionType": ["solo", "couple"],
+      "mobility": ["public_transport", "car_recommended"],
+      "seasonTags": ["summer", "green", "slow-trip"],
+      "tasteTagIds": ["quiet-healing", "photo-vibe", "walkable"],
+      "placeIds": ["hadong-tea"],
+      "subsidyIds": ["digital-tourcard"],
+      "sourceLinks": ["dgtourcard", "tourapi"],
+      "shareHook": "혼자 이동하기 편한 초록 동선"
+    },
+    {
+      "id": "hadong-family-green",
+      "title": "하동 가족 초록 산책",
+      "regionId": "hadong",
+      "duration": "one_day",
+      "companionType": ["family"],
+      "mobility": ["car_recommended"],
+      "seasonTags": ["summer", "green", "easy"],
+      "tasteTagIds": ["family-easy", "quiet-healing"],
+      "placeIds": ["hadong-tea"],
+      "subsidyIds": ["digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["dgtourcard", "ktostay", "tourapi"],
+      "shareHook": "가족이 쉬어가기 좋은 하동 후보"
+    },
+    {
+      "id": "gochang-history-day",
+      "title": "고창 고인돌 역사 하루",
+      "regionId": "gochang",
+      "duration": "one_day",
+      "companionType": ["family", "friends"],
+      "mobility": ["car_recommended", "public_transport"],
+      "seasonTags": ["summer", "history", "outdoor"],
+      "tasteTagIds": ["family-easy", "photo-vibe"],
+      "placeIds": ["gochang-dolmen"],
+      "subsidyIds": ["digital-tourcard"],
+      "sourceLinks": ["dgtourcard", "tourapi"],
+      "shareHook": "고창 준비중 혜택을 체크할 역사 코스"
+    },
+    {
+      "id": "gochang-slow-weekend",
+      "title": "고창 느린 주말 1박 2일",
+      "regionId": "gochang",
+      "duration": "one_night_two_days",
+      "companionType": ["couple", "family"],
+      "mobility": ["car_recommended"],
+      "seasonTags": ["summer", "stay", "slow-trip"],
+      "tasteTagIds": ["quiet-healing", "family-easy", "local-food"],
+      "placeIds": ["gochang-dolmen"],
+      "subsidyIds": ["digital-tourcard", "stay-festa-2026"],
+      "sourceLinks": ["dgtourcard", "ktostay", "tourapi"],
+      "shareHook": "숙박쿠폰 가능한 느린 주말 후보"
+    }
+  ],
+  "socialCuration": [
+    {
+      "sourceUrl": "https://www.instagram.com/jjinravel/",
+      "creatorHandle": "jjinravel",
+      "observedTags": ["혼여행", "국내여행", "뚜벅이"],
+      "vibeTags": ["quiet-healing", "walkable", "photo-vibe"],
+      "copyrightNote": "원문, 이미지, 영상은 저장하지 않고 공개 URL과 수동 태그만 사용",
+      "usedAs": "manual_tag_seed"
+    },
+    {
+      "sourceUrl": "https://korean.visitkorea.or.kr/dgtourcard/",
+      "creatorHandle": "visitkorea",
+      "observedTags": ["디지털관광주민증", "지역혜택"],
+      "vibeTags": ["local-food", "family-easy"],
+      "copyrightNote": "공식 페이지 요약과 링크만 사용하며 원문, 이미지, 영상은 저장하지 않고 수동 태그만 사용",
+      "usedAs": "inspiration_only"
+    }
+  ]
+}

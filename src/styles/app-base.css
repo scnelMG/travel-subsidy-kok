@@ -1,0 +1,31 @@
+:root {
+  --surface-primary: #f7f8fa;
+  --surface-card: #ffffff;
+  --surface-soft: #f2f4f6;
+  --text-primary: #191f28;
+  --text-secondary: #6b7684;
+  --text-tertiary: #8b95a1;
+  --border-default: #e5e8eb;
+  --accent-primary: #0064ff;
+  --accent-soft: #eef6ff;
+  --status-warning: #ff8a00;
+  --status-success: #00a661;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+}
