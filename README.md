@@ -45,8 +45,11 @@
 ```bash
 pnpm install --frozen-lockfile
 pnpm dev
+```
 
 ## 검증
+
+```bash
 pnpm test
 pnpm validate:data
 pnpm typecheck
