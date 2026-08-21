@@ -46,7 +46,7 @@
 pnpm install --frozen-lockfile
 pnpm dev
 
-# 검증
+## 검증
 pnpm test
 pnpm validate:data
 pnpm typecheck
