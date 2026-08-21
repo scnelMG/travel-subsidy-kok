@@ -5,7 +5,7 @@
 > 여행 조건을 고르면 지역 지원 혜택과 코스를 함께 추천하고, 신청 전에는 공식 출처와 준비 조건을 다시 확인하도록 돕는 모바일 프로토타입입니다.
 
 <p align="center">
-  <img src="assets/screenshots/home-mobile.png" alt="지원금여행콕 실제 홈 화면" width="320" />
+  <img src="assets/screenshots/home-mobile-frame.png" alt="지원금여행콕 실제 홈 화면" width="320" />
 </p>
 
 ## 왜 만들었나
@@ -21,7 +21,7 @@
 5. 저장함에서 코스를 다시 열고 공유할 수 있습니다.
 
 <p align="center">
-  <img src="assets/screenshots/recommendation-mobile.png" alt="지원금여행콕 실제 추천 결과 화면" width="320" />
+  <img src="assets/screenshots/recommendation-mobile-frame.png" alt="지원금여행콕 실제 추천 결과 화면" width="320" />
 </p>
 
 ## 핵심 구현
