@@ -4,7 +4,9 @@
 
 > 여행 조건을 고르면 지역 지원 혜택과 코스를 함께 추천하고, 신청 전에는 공식 출처와 준비 조건을 다시 확인하도록 돕는 모바일 프로토타입입니다.
 
-![지원금여행콕 실제 홈 화면](assets/screenshots/home-mobile.png)
+<p align="center">
+  <img src="assets/screenshots/home-mobile.png" alt="지원금여행콕 실제 홈 화면" width="320" />
+</p>
 
 ## 왜 만들었나
 
@@ -19,7 +21,7 @@
 5. 저장함에서 코스를 다시 열고 공유할 수 있습니다.
 
 <p align="center">
-  <img src="assets/screenshots/recommendation-mobile.png" alt="지원금여행콕 실제 추천 결과 화면" width="390" />
+  <img src="assets/screenshots/recommendation-mobile.png" alt="지원금여행콕 실제 추천 결과 화면" width="320" />
 </p>
 
 ## 핵심 구현
@@ -54,6 +56,6 @@ pnpm build
 
 ## 공개 범위와 한계
 
-- 실제 서비스 화면은 이 저장소의 로컬 빌드 결과만 사용했습니다. 생성 이미지나 임의의 목업은 포함하지 않았습니다.
+- 공개: 실제 로컬 빌드 화면, 추천·저장·공유·검증 로직
 - 지원 프로그램의 대상·지급·접수 상태는 변경될 수 있으므로, 정적 카탈로그를 운영 데이터로 간주하면 안 됩니다.
 - 배포·결제·실제 신청 대행 기능은 포함하지 않은 기능 프로토타입입니다.
